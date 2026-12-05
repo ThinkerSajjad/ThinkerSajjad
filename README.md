@@ -7,7 +7,7 @@ I design and ship web apps, SaaS platforms, dashboards, and e-commerce solutions
 ## AI-NATIVE WORKFLOW
  
 <p align="center">
-  <img src="./assets/ai-workflow.svg" width="100%" alt="AI-native development workflow: Understand, Plan, Build, Debug, Refine, Test and Ship, with Claude Code, OpenAI Codex and Cursor assisting every stage" />
+  <img src="https://i.postimg.cc/Y2Qwt5kW/ai-workflow.jpg" width="100%" alt="AI-native development workflow: Understand, Plan, Build, Debug, Refine, Test and Ship, with Claude Code, OpenAI Codex and Cursor assisting every stage" />
 </p>
  
 ## TECHNICAL EXPERTISE
