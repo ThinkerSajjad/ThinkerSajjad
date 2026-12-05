@@ -12,32 +12,46 @@ I enjoy turning complex ideas into polished, reliable, and user-friendly product
 
 **Frontend**
 
-![Next.js](https://img.shields.io/badge/Next.js-222222?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-222222?style=flat-square&logo=tailwindcss&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-222222?style=flat-square&logo=redux&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-222222?style=flat-square&logo=mui&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-222222?style=flat-square&logo=framer&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Next.js-222222?style=flat-square&logo=next.js&logoColor=white" height="30" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=white" height="30" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=white" height="30" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white" height="30" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-222222?style=flat-square&logo=tailwindcss&logoColor=white" height="30" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-222222?style=flat-square&logo=redux&logoColor=white" height="30" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/Material_UI-222222?style=flat-square&logo=mui&logoColor=white" height="30" alt="Material UI" />
+  <img src="https://img.shields.io/badge/Framer_Motion-222222?style=flat-square&logo=framer&logoColor=white" height="30" alt="Framer Motion" />
+</p>
 
 **Backend & Database**
 
-![Node.js](https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-222222?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-222222?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-222222?style=flat-square&logo=postgresql&logoColor=white)
-![MSSQL](https://img.shields.io/badge/Microsoft_SQL_Server-222222?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-222222?style=flat-square&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=white" height="30" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-222222?style=flat-square&logo=express&logoColor=white" height="30" alt="Express.js" />
+  <img src="https://img.shields.io/badge/MongoDB-222222?style=flat-square&logo=mongodb&logoColor=white" height="30" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-222222?style=flat-square&logo=postgresql&logoColor=white" height="30" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-222222?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="30" alt="MSSQL" />
+  <img src="https://img.shields.io/badge/Firebase-222222?style=flat-square&logo=firebase&logoColor=white" height="30" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=white" height="30" alt="Supabase" />
+</p>
 
 **Integrations & Development Tools**
 
-![OpenAI](https://img.shields.io/badge/OpenAI_API-222222?style=flat-square&logo=openai&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-222222?style=flat-square&logo=clerk&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-222222?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-222222?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/OpenAI_API-222222?style=flat-square&logo=openai&logoColor=white" height="30" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Clerk-222222?style=flat-square&logo=clerk&logoColor=white" height="30" alt="Clerk" />
+  <img src="https://img.shields.io/badge/AWS-222222?style=flat-square&logo=amazonaws&logoColor=white" height="30" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-222222?style=flat-square&logo=docker&logoColor=white" height="30" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white" height="30" alt="Git" />
+</p>
+
+---
+
+### GITHUB CONTRIBUTIONS
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThinkerSajjad&theme=transparent&hide_border=true&ring=555555&fire=777777&currStreakLabel=777777" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
@@ -98,13 +112,6 @@ A digital space for preserving memories and celebrating lives.
 
 [Visit Sentemio →](https://sentemio.de)
 
----
-
-### GITHUB CONTRIBUTIONS
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThinkerSajjad&theme=transparent&hide_border=true&ring=555555&fire=777777&currStreakLabel=777777" alt="GitHub Contribution Streak" />
-</p>
 
 ---
 
