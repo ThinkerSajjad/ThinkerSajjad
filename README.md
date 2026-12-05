@@ -1,123 +1,132 @@
-# Hi, I'm Muhammad Sajjad
+ <div align="center">
 
-### AI-Native Full-Stack Developer · Building Thoughtful Digital Experiences
+# MUHAMMAD SAJJAD
 
-I build modern web applications with a focus on **clean architecture, refined interfaces, and exceptional user experiences**. I care about the details—from the underlying code structure to the smallest elements of the interface.
+### AI-NATIVE FULL-STACK DEVELOPER
 
-I enjoy turning complex ideas into polished, reliable, and user-friendly products.
+**Thoughtful Engineering · Clean Architecture · Refined User Experiences**
 
----
+I build modern web applications by combining strong engineering fundamentals with AI-powered development workflows. My focus is on creating products that are reliable, intuitive, and thoughtfully designed.
 
-### TECHNICAL EXPERTISE
+[LinkedIn](https://www.linkedin.com/in/md-sajjad/) &nbsp;·&nbsp; [GitHub](https://github.com/ThinkerSajjad) &nbsp;·&nbsp; [Fiverr](https://www.fiverr.com/webidealist)
 
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-222222?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-222222?style=flat-square&logo=tailwindcss&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-222222?style=flat-square&logo=redux&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-222222?style=flat-square&logo=mui&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-222222?style=flat-square&logo=framer&logoColor=white)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-222222?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-222222?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-222222?style=flat-square&logo=postgresql&logoColor=white)
-![MSSQL](https://img.shields.io/badge/Microsoft_SQL_Server-222222?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-222222?style=flat-square&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=white)
-
-**Integrations & Development Tools**
-
-![OpenAI](https://img.shields.io/badge/OpenAI_API-222222?style=flat-square&logo=openai&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-222222?style=flat-square&logo=clerk&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-222222?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-222222?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white)
+</div>
 
 ---
 
-### FEATURED PROJECTS
+## TECHNICAL EXPERTISE
 
-**01 · PracticeVault**  
-*Practice Management Platform*
+### Frontend Development
 
-A healthcare practice-management platform with appointment, billing, and external claims-processing workflows.
+<p>
+  <img height="44" src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind" />
+</p>
 
-[![PracticeVault Preview](https://i.postimg.cc/pdspcN99/clients.png)](https://www.practice-vault.com/)
+<p>
+  <img height="44" src="https://skillicons.dev/icons?i=redux,materialui,framer" />
+</p>
 
-[Visit PracticeVault →](https://www.practice-vault.com/)
+### Backend & Database
+
+<p>
+  <img height="44" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" />
+</p>
+
+<p>
+  <img height="44" src="https://skillicons.dev/icons?i=firebase,supabase" />
+</p>
+
+### Integrations & Development Tools
+
+<p>
+  <img height="44" src="https://skillicons.dev/icons?i=aws,docker,git,github" />
+</p>
+
+**Additional Experience:** OpenAI API · Claude API · Clerk · Stripe · PayPal · AI-assisted development with Claude Code, Codex, Cursor, Windsurf, Lovable, and v0.
+
+### GitHub Contributions
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ThinkerSajjad&theme=transparent&hide_border=true&ring=888888&fire=AAAAAA&currStreakLabel=AAAAAA&sideLabels=888888&dates=888888" alt="GitHub Contribution Streak" />
+
+</div>
 
 ---
 
-**02 · RapidStart**  
-*AI-Powered Business Automation Platform*
+## SELECTED PROJECTS
 
-A platform designed to help small businesses grow through AI-powered automation.
+### 01 — PracticeVault
+**Healthcare Practice Management Platform**
 
-[![RapidStart Preview](https://i.postimg.cc/tCMqwC3H/Screenshot-2024-12-22-004756.png)](https://rapidstart.net/)
+A practice-management platform featuring appointment scheduling, billing workflows, and integration with external healthcare claims-processing services.
 
-[Visit RapidStart →](https://rapidstart.net/)
+<div align="center">
+  <a href="https://www.practice-vault.com/">
+    <img width="100%" src="https://i.postimg.cc/pdspcN99/clients.png" alt="PracticeVault Preview" />
+  </a>
+</div>
+
+[Explore PracticeVault ↗](https://www.practice-vault.com/)
 
 ---
 
-**03 · Captain Contrat**  
-*Legal, Administrative & Accounting Services Platform*
+### 02 — RapidStart
+**AI-Powered Business Automation Platform**
+
+A platform designed to help small businesses streamline operations and grow through AI-powered automation.
+
+[Explore RapidStart ↗](https://rapidstart.net/)
+
+---
+
+### 03 — Captain Contrat
+**Legal, Administrative & Accounting Services Platform**
 
 A French online platform helping entrepreneurs, freelancers, and small-to-medium businesses manage legal, administrative, and accounting tasks. Founded in Paris in 2013 by Philippe and Maxime Wagner, Captain Contrat operates as part of the Implid group.
 
-[![Captain Contrat Preview](https://i.postimg.cc/767fNKzJ/d07429de-8b24-4157-ad2a-56a2e8cb785f.png)](https://captain-contrat.vercel.app/)
+<div align="center">
+  <a href="https://captain-contrat.vercel.app/">
+    <img width="100%" src="https://i.postimg.cc/767fNKzJ/d07429de-8b24-4157-ad2a-56a2e8cb785f.png" alt="Captain Contrat Preview" />
+  </a>
+</div>
 
-[Explore Captain Contrat →](https://captain-contrat.vercel.app/)
-
-[Official Website](https://www.captaincontrat.com/) · [Company Background](https://fr.wikipedia.org/wiki/Captain_Contrat) · [Customer Reviews](https://www.trustpilot.com/review/captaincontrat.com)
-
----
-
-**04 · Master Studies**  
-*Online Course Discovery Platform*
-
-A frontend implementation of an online course-finder platform.
-
-[![Master Studies Preview](https://i.postimg.cc/htSgQR4Y/Screenshot-2024-12-22-003514.png)](https://masterstudies-446jii5ji-sajjads-projects-8e4bba01.vercel.app/en/master)
-
-[Explore Master Studies →](https://masterstudies-446jii5ji-sajjads-projects-8e4bba01.vercel.app/en/master)
+[Explore Captain Contrat ↗](https://captain-contrat.vercel.app/)
 
 ---
 
-**05 · Sentemio**  
-*Digital Memorial Platform*
+### 04 — Master Studies
+**Online Course Discovery Platform**
+
+A frontend implementation of an online course-finder platform, designed to help users discover educational opportunities.
+
+[Explore Master Studies ↗](https://masterstudies-446jii5ji-sajjads-projects-8e4bba01.vercel.app/en/master)
+
+---
+
+### 05 — Sentemio
+**Digital Memorial Platform**
 
 A digital space for preserving memories and celebrating lives.
 
-[![Sentemio Preview](https://i.postimg.cc/m2zXCKKB/Screenshot-165.png)](https://sentemio.de)
-
-[Visit Sentemio →](https://sentemio.de)
+[Visit Sentemio ↗](https://sentemio.de)
 
 ---
 
-### GITHUB CONTRIBUTIONS
+## LET'S CONNECT
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThinkerSajjad&theme=transparent&hide_border=true&ring=555555&fire=777777&currStreakLabel=777777" alt="GitHub Contribution Streak" />
-</p>
+| | |
+|:--|:--|
+| **Email** | [muhammad.sajjad.pstu@gmail.com](mailto:muhammad.sajjad.pstu@gmail.com) |
+| **Location** | Dhaka, Bangladesh |
+| **Fiverr** | [@webidealist](https://www.fiverr.com/webidealist) |
+| **LinkedIn** | [Muhammad Sajjad](https://www.linkedin.com/in/md-sajjad/) |
+| **GitHub** | [@ThinkerSajjad](https://github.com/ThinkerSajjad) |
 
----
-
-### LET'S CONNECT
-
-- **Email:** [muhammad.sajjad.pstu@gmail.com](mailto:muhammad.sajjad.pstu@gmail.com)
-- **Location:** Dhaka, Bangladesh
-- **Fiverr:** [@webidealist](https://www.fiverr.com/webidealist)
-- **LinkedIn:** [Muhammad Sajjad](https://www.linkedin.com/in/md-sajjad/)
-- **GitHub:** [@ThinkerSajjad](https://github.com/ThinkerSajjad)
+<div align="center">
 
 ---
 
-<p align="center">
-  <sub>Thoughtful engineering. Attention to detail. Better digital experiences.</sub>
-</p>
+*Thoughtful engineering. Attention to detail. Better digital experiences.*
+
+</div>
