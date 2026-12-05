@@ -1,63 +1,123 @@
-# Hi! I'm Muhammad Sajjad
+# Hi, I'm Muhammad Sajjad
 
-#### A Versatile Fullstack Web Developer, Creating seamless User Experience
+### AI-Native Full-Stack Developer · Building Thoughtful Digital Experiences
 
----
+I build modern web applications with a focus on **clean architecture, refined interfaces, and exceptional user experiences**. I care about the details—from the underlying code structure to the smallest elements of the interface.
 
-<div style="display: flex; justify-content: space-around; padding: 10px; background-color: #f3e5f5; border-radius: 10px;">
-  <div>
-    <h3>My Expertise</h3>
-    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-      <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React.js" />
-      <img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Material%20UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white" alt="Material UI" />
-      <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-      <img src="https://img.shields.io/badge/Clerk-0055FF?style=for-the-badge&logo=clerk&logoColor=white" alt="Clerk" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-      <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-      <img src="https://img.shields.io/badge/Bland%20AI-00ADEF?style=for-the-badge&logo=ai&logoColor=white" alt="Bland AI" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-    </div>
-  </div>
-</div>
-
-<div style="display: flex; justify-content: space-around; padding: 10px; background-color: #f3e5f5; border-radius: 10px;">
-  <div>
-    <h4>Total Contributions</h4>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThinkerSajjad" alt="Total Contributions" />
-  </div>
-</div>
-
-## About Me
-- 📧 Email: [muhammad.sajjad.pstu@gmail.com](mailto:muhammad.sajjad.pstu@gmail.com) 
-- 🌍 Location: Dhaka, Bangladesh
-- 🤝 Fiverr: [@webidealist](https://www.fiverr.com/webidealist?up_rollout=true)
-- 💼 LinkedIn: [Muhammad Sajjad](https://www.linkedin.com/in/md-sajjad/)
-
-## Projects
-
-### [Sentemio- A digital memorial website](https://sentemio.de)
-![Project One Image](https://i.postimg.cc/m2zXCKKB/Screenshot-165.png)
-
-### [RapidStart- Landing page of an AI-powered platform to grow small business](https://rapidstart.net/)
-![Project Two Image](https://i.postimg.cc/tCMqwC3H/Screenshot-2024-12-22-004756.png)
-
-### [Master Studies- Frontend version of an online course finder platform](https://masterstudies-446jii5ji-sajjads-projects-8e4bba01.vercel.app/en/master)
-![Project Three Image](https://i.postimg.cc/htSgQR4Y/Screenshot-2024-12-22-003514.png)
-
-
-### [Sandalwood Memories- Preserve memories](https://www.sandalwoodmemories.com/)
-![Project Four Image](https://i.postimg.cc/kgWThKnH/Screenshot-166.png)
+I enjoy turning complex ideas into polished, reliable, and user-friendly products.
 
 ---
 
-Thank you for visiting my profile! 😊
+### TECHNICAL EXPERTISE
+
+**Frontend**
+
+![Next.js](https://img.shields.io/badge/Next.js-222222?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-222222?style=flat-square&logo=tailwindcss&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-222222?style=flat-square&logo=redux&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-222222?style=flat-square&logo=mui&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-222222?style=flat-square&logo=framer&logoColor=white)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-222222?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-222222?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-222222?style=flat-square&logo=postgresql&logoColor=white)
+![MSSQL](https://img.shields.io/badge/Microsoft_SQL_Server-222222?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-222222?style=flat-square&logo=firebase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=white)
+
+**Integrations & Development Tools**
+
+![OpenAI](https://img.shields.io/badge/OpenAI_API-222222?style=flat-square&logo=openai&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-222222?style=flat-square&logo=clerk&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-222222?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-222222?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### FEATURED PROJECTS
+
+**01 · PracticeVault**  
+*Practice Management Platform*
+
+A healthcare practice-management platform with appointment, billing, and external claims-processing workflows.
+
+[![PracticeVault Preview](https://i.postimg.cc/pdspcN99/clients.png)](https://www.practice-vault.com/)
+
+[Visit PracticeVault →](https://www.practice-vault.com/)
+
+---
+
+**02 · RapidStart**  
+*AI-Powered Business Automation Platform*
+
+A platform designed to help small businesses grow through AI-powered automation.
+
+[![RapidStart Preview](https://i.postimg.cc/tCMqwC3H/Screenshot-2024-12-22-004756.png)](https://rapidstart.net/)
+
+[Visit RapidStart →](https://rapidstart.net/)
+
+---
+
+**03 · Captain Contrat**  
+*Legal, Administrative & Accounting Services Platform*
+
+A French online platform helping entrepreneurs, freelancers, and small-to-medium businesses manage legal, administrative, and accounting tasks. Founded in Paris in 2013 by Philippe and Maxime Wagner, Captain Contrat operates as part of the Implid group.
+
+[![Captain Contrat Preview](https://i.postimg.cc/767fNKzJ/d07429de-8b24-4157-ad2a-56a2e8cb785f.png)](https://captain-contrat.vercel.app/)
+
+[Explore Captain Contrat →](https://captain-contrat.vercel.app/)
+
+[Official Website](https://www.captaincontrat.com/) · [Company Background](https://fr.wikipedia.org/wiki/Captain_Contrat) · [Customer Reviews](https://www.trustpilot.com/review/captaincontrat.com)
+
+---
+
+**04 · Master Studies**  
+*Online Course Discovery Platform*
+
+A frontend implementation of an online course-finder platform.
+
+[![Master Studies Preview](https://i.postimg.cc/htSgQR4Y/Screenshot-2024-12-22-003514.png)](https://masterstudies-446jii5ji-sajjads-projects-8e4bba01.vercel.app/en/master)
+
+[Explore Master Studies →](https://masterstudies-446jii5ji-sajjads-projects-8e4bba01.vercel.app/en/master)
+
+---
+
+**05 · Sentemio**  
+*Digital Memorial Platform*
+
+A digital space for preserving memories and celebrating lives.
+
+[![Sentemio Preview](https://i.postimg.cc/m2zXCKKB/Screenshot-165.png)](https://sentemio.de)
+
+[Visit Sentemio →](https://sentemio.de)
+
+---
+
+### GITHUB CONTRIBUTIONS
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThinkerSajjad&theme=transparent&hide_border=true&ring=555555&fire=777777&currStreakLabel=777777" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+### LET'S CONNECT
+
+- **Email:** [muhammad.sajjad.pstu@gmail.com](mailto:muhammad.sajjad.pstu@gmail.com)
+- **Location:** Dhaka, Bangladesh
+- **Fiverr:** [@webidealist](https://www.fiverr.com/webidealist)
+- **LinkedIn:** [Muhammad Sajjad](https://www.linkedin.com/in/md-sajjad/)
+- **GitHub:** [@ThinkerSajjad](https://github.com/ThinkerSajjad)
+
+---
+
+<p align="center">
+  <sub>Thoughtful engineering. Attention to detail. Better digital experiences.</sub>
+</p>
