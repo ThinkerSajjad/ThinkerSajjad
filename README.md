@@ -2,28 +2,13 @@
  
 ### AI-Native Full-Stack Developer · Next.js · TypeScript · Node.js
  
-I design, build, and ship web applications, SaaS platforms, dashboards, and e-commerce solutions for clients around the world. For 4+ years I've focused on **clean architecture, refined interfaces, and exceptional user experiences**, and I care about every detail, from how the system is structured to the smallest element of the interface.
+I design and ship web apps, SaaS platforms, dashboards, and e-commerce solutions for international clients. 4+ years of **clean architecture, refined interfaces, and exceptional user experiences**.
  
-I enjoy turning complex ideas into polished, reliable, and scalable products.
- 
-## MY AI-NATIVE WORKFLOW
- 
-AI is part of how I work at every stage of a project. I use tools like **Claude Code, OpenAI Codex, and Cursor** as a skilled pair-programmer. They speed up the work, and I stay in charge of the architecture, the code quality, and the final decisions.
+## AI-NATIVE WORKFLOW
  
 <p align="center">
-  <b>Understand</b> &nbsp;→&nbsp; <b>Plan</b> &nbsp;→&nbsp; <b>Build</b> &nbsp;→&nbsp; <b>Debug</b> &nbsp;→&nbsp; <b>Refine</b> &nbsp;→&nbsp; <b>Test</b> &nbsp;→&nbsp; <b>Ship</b>
+  <img src="./assets/ai-workflow.svg" width="100%" alt="AI-native development workflow: Understand, Plan, Build, Debug, Refine, Test and Ship, with Claude Code, OpenAI Codex and Cursor assisting every stage" />
 </p>
- 
-| Stage | How AI fits in |
-| :--- | :--- |
-| **Understand** | Analyze requirements and explore existing codebases quickly, so I get to the real problem sooner |
-| **Plan** | Shape the system architecture, data models, and technical approach before writing any code |
-| **Build** | Implement features across frontend, backend, and database with AI-assisted development |
-| **Debug** | Trace issues across the stack and fix root causes, not symptoms |
-| **Refine** | Refactor for readability, maintainability, and performance |
-| **Test & Ship** | Write tests with Vitest, review the changes, and deploy with confidence |
- 
-> On PracticeVault, using Claude Code for codebase analysis, feature work, and debugging saved **almost 200 hours** of development time.
  
 ## TECHNICAL EXPERTISE
  
@@ -90,7 +75,7 @@ AI is part of how I work at every stage of a project. I use tools like **Claude 
   <img src="https://img.shields.io/badge/PayPal-222222?style=for-the-badge&logo=paypal&logoColor=white" height="30" alt="PayPal" />
 </p>
  
-**Cloud & DevOps**
+**Cloud, DevOps & Testing**
  
 <p>
   <img src="https://img.shields.io/badge/Vercel-222222?style=for-the-badge&logo=vercel&logoColor=white" height="30" alt="Vercel" />
@@ -101,17 +86,10 @@ AI is part of how I work at every stage of a project. I use tools like **Claude 
   <img src="https://img.shields.io/badge/Git-222222?style=for-the-badge&logo=git&logoColor=white" height="30" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-222222?style=for-the-badge&logo=github&logoColor=white" height="30" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitLab-222222?style=for-the-badge&logo=gitlab&logoColor=white" height="30" alt="GitLab" />
-</p>
- 
-**Testing**
- 
-<p>
   <img src="https://img.shields.io/badge/Vitest-222222?style=for-the-badge&logo=vitest&logoColor=white" height="30" alt="Vitest" />
 </p>
  
-**System Architecture & Design:** Requirements Analysis · Technical Planning · Application Architecture · Database Design · Scalable Application Design
- 
-**Engineering Practices:** Codebase Analysis · Feature Development · Debugging · Refactoring · Code Review · Testing · Performance Optimization · Deployment
+<sub><b>Also:</b> Requirements Analysis · System Architecture · Database Design · Code Review · Refactoring · Performance Optimization</sub>
  
 ## GITHUB CONTRIBUTIONS
  
@@ -122,63 +100,39 @@ AI is part of how I work at every stage of a project. I use tools like **Claude 
 ## FEATURED PROJECTS
  
 ### 01 · PracticeVault
- 
-*Practice Management Platform*
- 
-A healthcare practice-management platform with appointment, billing, and external claims-processing workflows.
+*Practice Management Platform* · [Visit →](https://www.practice-vault.com/)  
+Healthcare practice management with appointment, billing, and claims-processing workflows.
  
 [![PracticeVault Preview](https://i.postimg.cc/pdspcN99/clients.png)](https://www.practice-vault.com/)
  
-[Visit PracticeVault →](https://www.practice-vault.com/)
- 
----
- 
 ### 02 · RapidStart
- 
-*AI-Powered Business Automation Platform*
- 
-A platform designed to help small businesses grow through AI-powered automation.
+*AI-Powered Business Automation Platform* · [Visit →](https://rapidstart.net/)  
+Helps small businesses grow through AI-powered automation.
  
 [![RapidStart Preview](https://i.postimg.cc/tCMqwC3H/Screenshot-2024-12-22-004756.png)](https://rapidstart.net/)
  
-[Visit RapidStart →](https://rapidstart.net/)
- 
----
- 
 ### 03 · Captain Contrat
- 
-*Legal, Administrative & Accounting Services Platform*
- 
-A French online platform helping entrepreneurs, freelancers, and small-to-medium businesses manage legal, administrative, and accounting tasks. Founded in Paris in 2013 by Philippe and Maxime Wagner, Captain Contrat operates as part of the Implid group.
+*Legal, Administrative & Accounting Services Platform* · [Explore →](https://captain-contrat.vercel.app/)  
+A French platform that helps entrepreneurs and SMBs handle legal, admin, and accounting tasks. · [Official Site](https://www.captaincontrat.com/) · [Background](https://fr.wikipedia.org/wiki/Captain_Contrat) · [Reviews](https://www.trustpilot.com/review/captaincontrat.com)
  
 [![Captain Contrat Preview](https://i.postimg.cc/767fNKzJ/d07429de-8b24-4157-ad2a-56a2e8cb785f.png)](https://captain-contrat.vercel.app/)
  
-[Explore Captain Contrat →](https://captain-contrat.vercel.app/)
- 
-[Official Website](https://www.captaincontrat.com/) · [Company Background](https://fr.wikipedia.org/wiki/Captain_Contrat) · [Customer Reviews](https://www.trustpilot.com/review/captaincontrat.com)
- 
----
- 
 ### 04 · Sentemio
- 
-*Digital Memorial Platform*
- 
+*Digital Memorial Platform* · [Visit →](https://sentemio.de)  
 A digital space for preserving memories and celebrating lives.
  
 [![Sentemio Preview](https://i.postimg.cc/m2zXCKKB/Screenshot-165.png)](https://sentemio.de)
  
-[Visit Sentemio →](https://sentemio.de)
- 
 ## LET'S CONNECT
  
-- **Email:** [muhammad.sajjad.pstu@gmail.com](mailto:muhammad.sajjad.pstu@gmail.com)
-- **Location:** Dhaka, Bangladesh
-- **Upwork:** [Top Rated Freelancer](https://www.upwork.com/freelancers/~017bb48577413adbe6)
-- **Fiverr:** [@webidealist](https://www.fiverr.com/webidealist)
-- **LinkedIn:** [Muhammad Sajjad](https://www.linkedin.com/in/md-sajjad/)
-- **GitHub:** [@ThinkerSajjad](https://github.com/ThinkerSajjad)
- 
----
+<p align="center">
+  <a href="mailto:muhammad.sajjad.pstu@gmail.com">Email</a> ·
+  <a href="https://www.upwork.com/freelancers/~017bb48577413adbe6">Upwork (Top Rated)</a> ·
+  <a href="https://www.fiverr.com/webidealist">Fiverr</a> ·
+  <a href="https://www.linkedin.com/in/md-sajjad/">LinkedIn</a> ·
+  <a href="https://github.com/ThinkerSajjad">GitHub</a> ·
+  Dhaka, Bangladesh
+</p>
  
 <p align="center">
   <sub>Thoughtful engineering. Attention to detail. Better digital experiences.</sub>
