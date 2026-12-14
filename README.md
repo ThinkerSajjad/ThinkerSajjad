@@ -103,7 +103,7 @@ I design and ship web apps, SaaS platforms, dashboards, and e-commerce solutions
 *Practice Management Platform* · [Visit →](https://www.practice-vault.com/)  
 Healthcare practice management with appointment, billing, and claims-processing workflows.
 
-[![PracticeVault Preview](https://i.postimg.cc/pdspcN99/clients.png)](https://www.practice-vault.com/)
+[![PracticeVault Preview](./assets/practicevault.png)](https://www.practice-vault.com/)
 
 ### 02 · RapidStart
 *AI-Powered Business Automation Platform* · [Visit →](https://rapidstart.net/)  
